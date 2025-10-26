@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yasser — Ethical Hacker & Pentester</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#0ea5e9; --muted:#94a3b8; --glass: rgba(255,255,255,0.04);
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:'Segoe UI', Tahoma, Arial; margin:0; background:linear-gradient(180deg,var(--bg),#071024); color:#e6eef8}
+    .wrap{max-width:var(--maxw); margin:28px auto; padding:20px}
+    header{display:flex;gap:20px;align-items:center}
+    .logo{width:84px;height:84px;border-radius:18px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted); margin-top:6px}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:22px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01)); padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .about ul{list-style:none;padding:0;margin:12px 0 0 0}
+    .about li{margin:8px 0;color:var(--muted)}
+    .cta{display:flex;gap:12px;margin-top:14px}
+    .btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn-primary{background:var(--accent);color:#041226}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:22px}
+    .service{padding:16px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}
+    .price{font-size:20px;font-weight:700;margin-top:10px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    .pricing-list{display:flex;flex-direction:column;gap:10px}
+    .price-row{display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:8px;background:var(--glass)}
+    form.contact{display:flex;flex-direction:column;gap:10px}
+    input, textarea, select{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:520px){
+      .gallery{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">YS</div>
+      <div>
+        <h1>ياسر — Ethical Hacker & Pentester</h1>
+        <p class="lead">CEH Certified — خبرة عملية فاختبار اختراق المواقع والتطبيقات. العمر: 20 سنة.</p>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div class="card about">
+        <h2>عني</h2>
+        <p style="color:var(--muted)">أنا ياسر — مختص فـالـEthical Hacking و Web App Pentesting. كنقدّم خدمات تقييم أمني شامل، تقارير قابلة للتنفيذ، ودعم بعد الاختبار.</p>
+        <ul>
+          <li><strong>شهادات:</strong> CEH</li>
+          <li><strong>السن:</strong> 20 سنة</li>
+          <li><strong>الإيميل:</strong> <a href="mailto:aouladaliyasser@gmail.com">aouladaliyasser@gmail.com</a></li>
+          <li><strong>الهاتف:</strong> 0643241013</li>
+        </ul>
+
+        <div class="cta">
+          <button class="btn btn-primary" onclick="scrollTo('#services')">أطلب خدمة</button>
+          <a class="btn btn-ghost" href="#contact">تواصل</a>
+        </div>
+
+        <h3 style="margin-top:18px">معرض أعمال / لقطات</h3>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop" >
+      </div>
+
+      <aside class="card">
+        <h3>Packages & Pricing</h3>
+        <div class="pricing-list">
+          <div class="price-row"><div>Quick Test (one-off)</div><div><strong>100 MAD</strong></div></div>
+          <div class="price-row"><div>Basic Scan — فحص آلي وصغير</div><div><strong>200 MAD</strong></div></div>
+          <div class="price-row"><div>Full Pentest — يدوي + آلي</div><div><strong>300 MAD</strong></div></div>
+          <div class="price-row"><div>Enterprise — شامل + دعم remediation</div><div><strong>500 MAD+</strong></div></div>
+        </div>
+        <h4 style="margin-top:12px">ملاحظة</h4>
+        <p style="color:var(--muted)">الأسعار تقريبية وتعتمد على حجم وتعقيد الموقع. قبل أي عمل خاص يكون Authorization / NDA موقعة.</p>
+        <div style="margin-top:12px">
+          <button class="btn btn-primary" onclick="scrollTo('#contact')">اطلب الآن</button>
+        </div>
+      </aside>
+    </div>
+
+    <section id="services" style="margin-top:22px">
+      <h2>الخدمات</h2>
+      <div class="services">
+        <div class="service card"><h3>Web Application Pentest</h3><p class="muted">فحص شامل للتطبيقات الأمامية والخلفية (OWASP Top 10).</p><div class="price">من 300 MAD</div></div>
+        <div class="service card"><h3>Vulnerability Assessment</h3><p class="muted">فحص آلي وتحديد نقاط الضعف مع توصيات سريعة.</p><div class="price">من 100 MAD</div></div>
+        <div class="service card"><h3>Authorized Exploit Proofs (Safe PoC)</h3><p class="muted">Proof-of-Concepts آمنة ومحددة ضمن النطاق المتفق عليه.</p><div class="price">حسب الاتفاق</div></div>
+      </div>
+    </section>
+
+    <section id="how" style="margin-top:22px">
+      <h2>كيف نخدم</h2>
+      <div class="card">
+        <ol style="color:var(--muted)">
+          <li>تعبئة نموذج النطاق + التوقيع على Authorization/NDA.</li>
+          <li>دفع جزء أو كامل المبلغ (بوابة دفع عبر الرابط).</li>
+          <li>البدء في الاختبار داخل النطاق المتفق عليه.</li>
+          <li>تسليم تقرير مفصل + فيديو مختصر يشرح النتائج.</li>
+          <li>Retest بعد التصليح إن طُلب.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <h2>تواصل وطلب خدمة</h2>
+      <div class="card">
+        <form class="contact" onsubmit="handleOrder(event)">
+          <label>اسم الزبون / الشركة<br><input id="c_name" name="name" required></label>
+          <label>الدومين / الـIP المراد اختباره<br><input id="c_target" name="target" required placeholder="example.com"></label>
+          <label>اختار الباقة<br>
+            <select id="c_package" name="package">
+              <option value="quick">Quick Test — $100</option>
+              <option value="basic">Basic — 100 MAD</option>
+              <option value="full">Full Pentest — 300 MAD</option>
+              <option value="enterprise">Enterprise — 500 MAD+</option>
+            </select>
+          </label>
+          <label>ملاحظات إضافية<br><textarea id="c_notes" name="notes" rows="4"></textarea></label>
+          <div style="display:flex;gap:10px">
+            <button class="btn btn-primary" type="submit">أرسل الطلب & اطلب الدفع</button>
+            <button class="btn btn-ghost" type="button" onclick="window.location='mailto:aouladaliyasser@gmail.com?subject=طلب%20خدمة%20Pentest&body=مرحبا%20ياسر'">إرسال إيميل</button>
+          </div>
+        </form>
+        <p style="color:var(--muted);margin-top:12px">قبل أي عمل: لازم Authorization/NDA موقعة. أي اختبار بلا إذن كتابي ممنوع قانونياً.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> ياسر — CEH Certified • البريد: <a href="mailto:aouladaliyasser@gmail.com">aouladaliyasser@gmail.com</a> • 0643241013</p>
+    </footer>
+  </div>
+
+  <!-- مكتبة EmailJS -->
+  <script src="https://cdn.emailjs.com/sdk/3.2.0/email.min.js"></script>
+  <script>
+    // إعداد السنة
+    document.getElementById('year').innerText = new Date().getFullYear();
+    function scrollTo(sel){ document.querySelector(sel).scrollIntoView({behavior:'smooth', block:'start'}); }
+
+    // === EmailJS setup ===
+    // Public Key اللي عطيتني:
+    emailjs.init("v-E-hCk042uEIa9dE"); // <-- public key (user ID)
+    
+    function handleOrder(e){
+      e.preventDefault();
+
+      const name = document.getElementById('c_name').value.trim();
+      const target = document.getElementById('c_target').value.trim();
+      const pkg = document.getElementById('c_package').value;
+      const notes = document.getElementById('c_notes').value.trim();
+
+      if(!name || !target) return alert('عمر الاسم و الدومين');
+
+      const templateParams = {
+        customer_name: name,
+        target: target,
+        package: pkg,
+        notes: notes,
+        to_email: 'aouladaliyasser@gmail.com'
+      };
+
+      // Service ID اللي عطيت: service_vrls157
+      // Template ID اللي درنا اقتراح: template_pentest_order
+      emailjs.send('service_vrls157', 'template_pentest_order', templateParams)
+      .then(function(response) {
+        console.log('SUCCESS!', response.status, response.text);
+        alert('✅ تم إرسال الطلب بنجاح! غادي نتواصل معاك قريباً عبر الإيميل.');
+        document.querySelector('.contact').reset();
+      }, function(error) {
+        console.log('FAILED...', error);
+        alert('⚠️ وقع خطأ أثناء الإرسال. شي مرة شوف Console ولا Authorized domains في EmailJS.');
+      });
+    }
+  </script>
+</body>
+</html>
